@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Hill Cafe | All Day Breakfast, Lunch & Specials</title>
+<meta name="description" content="The Hill Cafe. All day breakfast, lunch and weekly specials. Book a table online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a href="#main" class="skip">Skip to content</a>
+
+<!-- ===== NAV ===== -->
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="#top" class="logo" aria-label="The Hill Cafe home"><img class="logo-img" src="images/logo.png" alt="The Hill Cafe"></a>
+    <nav aria-label="Primary">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#visit">Visit</a></li>
+        <li><a href="#book">Book</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <a href="#book" class="btn btn-copper">Book a Table</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="top">
+  <div class="hero-media" aria-hidden="true">
+    <div class="fallback-bg"></div>
+    <!-- Hero poster image. Used on mobile and as the fallback while the video loads. -->
+    <img src="https://images.unsplash.com/photo-1767418238663-d79db1fb7f78?w=1600&q=80&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1767418238663-d79db1fb7f78?w=800&q=80&auto=format&fit=crop 800w, https://images.unsplash.com/photo-1767418238663-d79db1fb7f78?w=1600&q=80&auto=format&fit=crop 1600w, https://images.unsplash.com/photo-1767418238663-d79db1fb7f78?w=2400&q=80&auto=format&fit=crop 2400w" sizes="100vw" alt="Warm cafe interior" decoding="async" fetchpriority="high" onerror="this.remove()">
+    <!-- Video: export as H.264 MP4 (under 8 MB) and VP9 WebM for smaller size. Muted, looped, no audio. -->
+    <video id="heroVideo" autoplay muted loop playsinline preload="metadata" poster="https://images.unsplash.com/photo-1767418238663-d79db1fb7f78?w=1600&q=80&auto=format&fit=crop">
+      <source src="https://videos.pexels.com/video-files/6770222/6770222-uhd_2560_1440_24fps.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="wrap">
+    <span class="kicker hero-kicker">All day breakfast · Lunch · Specials</span>
+    <h1>Breakfast all day. <em>Lunch</em> too.</h1>
+    <div class="hero-foot">
+      <p class="hero-statement">Slow mornings, honest food and a menu that runs from breakfast to lunch. Come in, sit down, stay a while.</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-copper">View the Menu</a>
+        <a href="#book" class="btn btn-line">Book a Table</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== INFO STRIP ===== -->
+<div class="strip">
+  <div class="wrap">
+    <span>Open daily · 7:00am – 4:00pm</span>
+    <span>Surcharge: 10% weekends · 15% public holidays</span>
+    <span>GF options available on request</span>
+  </div>
+</div>
+
+<!-- ===== MARQUEE ===== -->
+<div class="marquee" aria-hidden="true">
+  <div class="track">
+    <span>All day breakfast</span><span>Lunch made to order</span><span>Fresh specials</span><span>Slow mornings</span><span>Good coffee</span>
+    <span>All day breakfast</span><span>Lunch made to order</span><span>Fresh specials</span><span>Slow mornings</span><span>Good coffee</span>
+  </div>
+</div>
+
+<!-- ===== WHY US ===== -->
+<section class="why" id="why">
+  <div class="wrap">
+    <div class="why-head reveal">
+      <span class="kicker">Why The Hill</span>
+      <h2>Three reasons <em>to stay.</em></h2>
+    </div>
+    <div class="why-grid">
+      <article class="why-card reveal">
+        <span class="why-num">01</span>
+        <h3>Breakfast all day</h3>
+        <p>Eggs your way, from the moment we open until the last table leaves. No waiting for the menu to switch.</p>
+      </article>
+      <article class="why-card reveal">
+        <span class="why-num">02</span>
+        <h3>Lunch, made to order</h3>
+        <p>Salads, bowls, burgers and seafood, cooked fresh when you order. Gluten free options on request.</p>
+      </article>
+      <article class="why-card reveal">
+        <span class="why-num">03</span>
+        <h3>Specials, always</h3>
+        <p>A rotating menu of seasonal plates, so there's always a reason to come back and try something new.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== INTRO ===== -->
+<section class="light" id="about">
+  <div class="wrap intro">
+    <div class="reveal">
+      <span class="kicker">About The Hill</span>
+      <h2>Good food. <em>Unhurried.</em></h2>
+      <p class="lead">The Hill Cafe is a neighbourhood spot for breakfast and lunch. Our all day breakfast ranges from eggs on toast to a truffle and brie omelette, and the lunch menu covers haloumi salads, fish tacos, spaghetti and poke bowls.</p>
+      <div class="facts">
+        <div class="fact"><strong>All Day</strong><span>Breakfast menu</span></div>
+        <div class="fact"><strong>Lunch</strong><span>Fresh, made to order</span></div>
+        <div class="fact"><strong>Weekly</strong><span>Specials</span></div>
+      </div>
+    </div>
+    <div class="intro-photo reveal">
+      <img src="https://images.unsplash.com/photo-1758649863410-2d35a9d36f70?w=1000&q=80&auto=format&fit=crop" alt="Inside The Hill Cafe" loading="lazy" decoding="async" width="800" height="1000" onerror="this.remove()">
+      <div class="ph">THE<br>HILL</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MENU ===== -->
+<section id="menu" style="background: var(--moss);">
+  <div class="wrap">
+    <div class="menu-head reveal">
+      <div>
+        <span class="kicker">The Menu</span>
+        <h2>Eat well, all day.</h2>
+      </div>
+      <p class="lead" style="max-width: 360px;">Prices in AUD. Surcharges may apply on weekends and public holidays.</p>
+    </div>
+
+    <div class="tabs reveal" role="tablist" aria-label="Menu sections">
+      <button class="tab" role="tab" id="tab-breakfast" aria-controls="panel-breakfast" aria-selected="true" data-tab="breakfast">All Day Breakfast</button>
+      <button class="tab" role="tab" id="tab-specials" aria-controls="panel-specials" aria-selected="false" data-tab="specials">Specials</button>
+      <button class="tab" role="tab" id="tab-lunch" aria-controls="panel-lunch" aria-selected="false" data-tab="lunch">Lunch</button>
+      <button class="tab" role="tab" id="tab-sides" aria-controls="panel-sides" aria-selected="false" data-tab="sides">Sides</button>
+    </div>
+
+    <div id="menuPanels"></div>
+
+    <div class="legend">
+      <span><b>V</b> Vegetarian</span>
+      <span><b>GF</b> Gluten free</span>
+      <span><b>A</b> Australian seafood</span>
+      <span><b>GF option</b> available on request</span>
+    </div>
+    <div class="notice">Surcharge applies: 10% on weekends and 15% on public holidays.</div>
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section id="gallery" style="background: var(--ink);">
+  <div class="wrap">
+    <div class="menu-head reveal">
+      <div>
+        <span class="kicker">Gallery</span>
+        <h2>A look inside.</h2>
+      </div>
+    </div>
+    <div class="gallery">
+      <figure class="gal g1 reveal"><img src="https://images.unsplash.com/photo-1506084868230-bb9d95c24759?w=1200&q=80&auto=format&fit=crop" alt="Pancakes served on a blue and white plate" loading="lazy" decoding="async" width="1200" height="900" onerror="this.remove()"><figcaption class="cap">Breakfast</figcaption></figure>
+      <figure class="gal g2 reveal"><img src="https://images.unsplash.com/photo-1775179424139-bd65d79c132e?w=1200&q=80&auto=format&fit=crop" alt="Guests relaxing in a sunlit cafe" loading="lazy" decoding="async" width="1200" height="800" onerror="this.remove()"><figcaption class="cap">The dining room</figcaption></figure>
+      <figure class="gal g3 reveal"><img src="https://images.unsplash.com/photo-1553787499-4036afbbcd8d?w=800&q=80&auto=format&fit=crop" alt="Coffee being poured into a glass cup" loading="lazy" decoding="async" width="800" height="800" onerror="this.remove()"></figure>
+      <figure class="gal g4 reveal"><img src="https://images.unsplash.com/photo-1688923130928-8468d6af8d7e?w=900&q=80&auto=format&fit=crop" alt="Fresh salad in a white bowl" loading="lazy" decoding="async" width="900" height="900" onerror="this.remove()"></figure>
+      <figure class="gal g5 reveal"><img src="https://images.unsplash.com/photo-1457460866886-40ef8d4b42a0?w=900&q=80&auto=format&fit=crop" alt="Burger and fries on a plate" loading="lazy" decoding="async" width="900" height="900" onerror="this.remove()"></figure>
+      <figure class="gal g6 reveal"><img src="https://images.unsplash.com/photo-1660836579059-533e7a1839b7?w=1200&q=80&auto=format&fit=crop" alt="Pancakes with whipped cream and syrup" loading="lazy" decoding="async" width="1200" height="800" onerror="this.remove()"><figcaption class="cap">Sweet plates</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===== VISIT & BOOKING ===== -->
+<section id="visit" class="light">
+  <div class="wrap visit">
+    <div class="visit-card reveal">
+      <span class="kicker">Visit Us</span>
+      <h3>Find The Hill Cafe</h3>
+      <div class="info-row"><span>Address</span><span>Shop 4, 100 Example Street, Sydney NSW 2000</span></div>
+      <div class="info-row"><span>Opening hours</span><span>Mon – Fri 7:00am – 4:00pm · Sat – Sun 8:00am – 4:00pm</span></div>
+      <div class="info-row"><span>Phone</span><span><a href="tel:+61290000000">(02) 9000 0000</a></span></div>
+      <div class="info-row"><span>Email</span><span><a href="mailto:hello@hillcafe-demo.com.au">hello@hillcafe-demo.com.au</a></span></div>
+      <div style="margin-top: 30px;">
+        <a href="https://www.google.com/maps/search/?api=1&query=Shop+4+100+Example+Street+Sydney+NSW+2000" target="_blank" rel="noopener" class="link">Get Directions</a>
+      </div>
+    </div>
+
+    <div class="book reveal" id="book">
+      <h3>Book a table</h3>
+      <p>Tell us when you'd like to come in. We'll confirm by phone or email.</p>
+      <form id="bookingForm" novalidate>
+        <div class="form-row">
+          <div class="field">
+            <label for="bName">Name</label>
+            <input id="bName" name="name" type="text" autocomplete="name" required>
+            <span class="err" data-err="bName"></span>
+          </div>
+          <div class="field">
+            <label for="bGuests">Guests</label>
+            <select id="bGuests" name="guests">
+              <option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6+</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="bDate">Date</label>
+            <input id="bDate" name="date" type="date" required>
+            <span class="err" data-err="bDate"></span>
+          </div>
+          <div class="field">
+            <label for="bTime">Time</label>
+            <input id="bTime" name="time" type="time" required>
+            <span class="err" data-err="bTime"></span>
+          </div>
+        </div>
+        <div class="field">
+          <label for="bPhone">Phone</label>
+          <input id="bPhone" name="phone" type="tel" autocomplete="tel" placeholder="04xx xxx xxx" required>
+          <span class="err" data-err="bPhone"></span>
+        </div>
+        <button type="submit" class="btn btn-copper">Request Booking</button>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FINAL CTA ===== -->
+<section class="final">
+  <div class="wrap reveal">
+    <span class="kicker">The Hill Cafe</span>
+    <h2>Come hungry.</h2>
+    <a href="#menu" class="btn btn-ink">View the Menu</a>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="f-top">
+      <div class="f-brand">
+        <div class="logo"><img class="logo-img" src="images/logo.png" alt="The Hill Cafe"></div>
+        <p>All day breakfast and lunch, with specials every week. Come in, sit down, stay a while.</p>
+        <a href="#book" class="btn btn-copper f-cta">Book a Table</a>
+      </div>
+      <nav class="f-col" aria-label="Footer">
+        <h4>Explore</h4>
+        <a href="#menu">All Day Breakfast</a>
+        <a href="#menu">Lunch</a>
+        <a href="#menu">Specials</a>
+        <a href="#gallery">Gallery</a>
+      </nav>
+      <div class="f-col">
+        <h4>Visit</h4>
+        <p>Shop 4, 100 Example Street<br>Sydney NSW 2000, Australia</p>
+        <p>Mon – Fri · 7:00am – 4:00pm<br>Sat – Sun · 8:00am – 4:00pm</p>
+      </div>
+      <div class="f-col">
+        <h4>Contact</h4>
+        <a href="tel:+61290000000">(02) 9000 0000</a>
+        <a href="mailto:hello@hillcafe-demo.com.au">hello@hillcafe-demo.com.au</a>
+        <div class="socials" aria-label="Social media">
+          <a href="#" aria-label="Instagram" class="soc"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+          <a href="#" aria-label="Facebook" class="soc"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="#" aria-label="TikTok" class="soc"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="f-mark" aria-hidden="true">HILL CAFE</div>
+    <div class="f-bottom">
+      <span>© <span id="year"></span> The Hill Cafe. All rights reserved.</span>
+      <span>Surcharges apply on weekends (10%) and public holidays (15%).</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
